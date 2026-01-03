@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Luxury Landing</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="css/all.css" />
+</head>
+
+<body>
+<canvas id="snow-canvas"></canvas>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">WINES</div>
+<div class="hamburger" id="hamburger">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+    <nav>
+      <ul>
+        <li><a href="#about">VỀ CHÚNG TÔI</a></li>
+        <li><a href="#procedure">QUY TRÌNH</a></li>
+        <li><a href="#commit">CAM KẾT</a></li>
+        <li><a href="#galary">HÌNH ẢNH</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- BANNER -->
+  <section class="banner">
+
+  <!-- SLIDER -->
+  <div class="banner-slider">
+    <div class="slide active">
+      <div class="banner-img left img-1"></div>
+      <div class="banner-img right img-2"></div>
+    </div>
+
+    <div class="slide">
+      <div class="banner-img left img-3"></div>
+      <div class="banner-img right img-4"></div>
+    </div>
+
+    <div class="slide">
+      <div class="banner-img left img-5"></div>
+      <div class="banner-img right img-6"></div>
+    </div>
+  </div>
+
+  <!-- OVERLAY -->
+  <div class="banner-overlay"></div>
+
+<div class="decor decor-line"></div>
+<div class="decor decor-line-bottom"></div>
+
+  
+  <!-- TEXT CỐ ĐỊNH -->
+  <div class="banner-text">
+    <span class="line-1">Nhanh chóng - An toàn - Bảo mật</span>
+    <h1 class="line-2">THU MUA ĐỒ HIỆU</h1>
+    <p class="line-3">ĐỒNG HỒ - TÚI XÁCH - GIÀY DÉP - QUẦN ÁO - VÍ - PHỤ KIỆN ...</p>
+  </div>
+
+  <!-- ACCENT IMAGES -->
+<div class="accent accent-top-right"></div>
+<div class="accent accent-bottom-left"></div>
+
+<div class="banner-dots">
+  <span class="dot active" data-slide="0"></span>
+  <span class="dot" data-slide="1"></span>
+  <span class="dot" data-slide="2"></span>
+</div>
+</section>
+
+<section class="feature-section" id="commit">
+  <div class="feature-container">
+
+    <div class="feature-box">
+      <div class="feature-icon">
+        <img alt="uy tín" src="images/ic-quality.png" />
+      </div>
+      <div class="feature-text">
+        <h4>Uy tín</h4>
+        <p>Định giá trong 5 phút</p>
+      </div>
+    </div>
+
+    <div class="feature-box">
+      <div class="feature-icon">
+        <img alt="tận nơi" src="images/ic-truck.png" />
+        
+      </div>
+      <div class="feature-text">
+        <h4>Tận nơi</h4>
+        <p>Không lưu thông tin khách</p>
+      </div>
+    </div>
+
+    <div class="feature-box">
+      <div class="feature-icon">
+        <img alt="nhanh chóng" src="images/ic-money.png" />
+
+      </div>
+      <div class="feature-text">
+        <h4>Nhanh chóng</h4>
+        <p>Thu mua tận nơi</p>
+      </div>
+    </div>
+
+    <div class="feature-box">
+      <div class="feature-icon">
+        <img alt="bảo mật" src="images/ic-secure.png" />
+
+      </div>
+      <div class="feature-text">
+        <h4>Bảo mật</h4>
+        <p>Tiền mặt & chuyển khoản</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="editorial-section" id="about">
+  <div class="editorial-wrapper">
+
+    <!-- ẢNH TRÁI -->
+    <div class="editorial-image left">
+      <img src="./images/fashion-1.jpg" alt="Luxury item">
+    </div>
+
+    <!-- NỘI DUNG GIỮA -->
+    <div class="editorial-center">
+      <span class="small-text">Về chúng tôi</span>
+      <h2 class="big-text">TOP 1 THU MUA ĐỒ HIỆU</h2>
+
+      <div class="center-icon">
+      <img src="./images/main-ic.svg" alt="Luxury item">
+      </div>
+
+      <p class="desc-text">
+        Với nhiều năm kinh nghiệm trong lĩnh vực kinh doanh đồ hiệu, phụ kiện và thời trang từ các thương hiệu danh tiếng, <strong>Muadohieu.com</strong> tự hào là điểm đến mua sắm được đông đảo khách hàng tin tưởng lựa chọn. Chúng tôi mang đến giải pháp mua bán tiện lợi, nhanh chóng, giúp khách hàng tiết kiệm thời gian và dễ dàng tìm được sản phẩm phù hợp với nhu cầu. Mọi dịch vụ tại <strong>Muadohieu.com</strong> đều được xây dựng với mục tiêu cao nhất là sự hài lòng của khách hàng. Chúng tôi trân trọng và hân hạnh được đồng hành cùng quý khách.</p>
+    </div>
+
+    <!-- ẢNH PHẢI -->
+    <div class="editorial-image right">
+      <img src="./images/fashion-3.jpg" alt="Luxury item">
+    </div>
+
+  </div>
+</section>
+
+<section class="logo-section">
+  <div class="logo-wrapper">
+
+    <!-- viewport để che phần tràn -->
+    <div class="logo-viewport">
+      <div class="logo-track" id="logoTrack">
+
+        <div class="logo-item"><img src="./images/logo-rolex.png"></div>
+        <div class="logo-item"><img src="./images/logo-gucci.png"></div>
+        <div class="logo-item"><img src="./images/logo-lv.png"></div>
+        <div class="logo-item"><img src="./images/logo-hermes.png"></div>
+        <div class="logo-item"><img src="./images/logo-balenciaga.png"></div>
+        <div class="logo-item"><img src="./images/logo-dior.png"></div>
+        <div class="logo-item"><img src="./images/logo-dolice.png"></div>
+        <div class="logo-item"><img src="./images/logo-prada.png"></div>
+
+         <!-- LIST 2 (CLONE) -->
+        <div class="logo-item"><img src="./images/logo-rolex.png"></div>
+        <div class="logo-item"><img src="./images/logo-gucci.png"></div>
+        <div class="logo-item"><img src="./images/logo-lv.png"></div>
+        <div class="logo-item"><img src="./images/logo-hermes.png"></div>
+        <div class="logo-item"><img src="./images/logo-balenciaga.png"></div>
+        <div class="logo-item"><img src="./images/logo-dior.png"></div>
+        <div class="logo-item"><img src="./images/logo-dolice.png"></div>
+        <div class="logo-item"><img src="./images/logo-prada.png"></div>
+
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="purchase-process" id="procedure">
+
+  <!-- BLOCK TRÊN -->
+  <div class="process-header">
+    <span class="process-subtitle">UY TÍN – CHUYÊN NGHIỆP</span>
+    <h2 class="process-title">QUY TRÌNH THU MUA</h2>
+    <div class="process-icon">
+      <img src="./images/main-ic.svg" alt="Luxury item">
+    </div>
+  </div>
+
+  <!-- BLOCK DƯỚI -->
+  <div class="process-body">
+
+    <!-- BÊN TRÁI -->
+    <div class="process-column process-left">
+      <div class="process-step">
+        <span class="step-title">TIẾP NHẬN THÔNG TIN</span>
+        <p class="step-desc">Khách hàng gửi hình ảnh, thông tin sản phẩm (đồng hồ, túi xách, phụ kiện) qua hotline hoặc zalo để được tư vấn ban đầu.</p>
+      </div>
+      <div class="process-step">
+        <span class="step-title">ĐỊNH GIÁ SƠ BỘ</span>
+        <p class="step-desc">Đội ngũ chuyên gia tiến hành định giá nhanh dựa trên thương hiệu, tình trạng, phụ kiện và giá thị trường hiện tại.</p>
+      </div>
+      <div class="process-step">
+        <span class="step-title">KIỂM TRA CHI TIẾT</span>
+        <p class="step-desc">Sản phẩm được kiểm tra trực tiếp: serial, phụ kiện, độ nguyên bản, mức độ hao mòn nhằm đảm bảo tính xác thực.</p>
+      </div>
+    </div>
+
+    <!-- Ở GIỮA -->
+    <div class="process-center-image">
+      <img src="./images/logo-middle.png" alt="">
+    </div>
+
+    <!-- BÊN PHẢI -->
+    <div class="process-column process-right">
+      <div class="process-step">
+        <span class="step-title">THỐNG NHẤT GIÁ</span>
+        <p class="step-desc">Hai bên trao đổi và chốt mức giá cuối cùng minh bạch, rõ ràng, không phát sinh chi phí ẩn.</p>
+      </div>
+      <div class="process-step">
+        <span class="step-title">THANH TOÁN NGAY</span>
+        <p class="step-desc">Thanh toán linh hoạt bằng tiền mặt hoặc chuyển khoản, hoàn tất ngay sau khi thống nhất giao dịch.</p>
+      </div>
+      <div class="process-step">
+        <span class="step-title">BẢO MẬT & HẬU MÃI</span>
+        <p class="step-desc">Thông tin khách hàng được bảo mật tuyệt đối, hỗ trợ tư vấn và chăm sóc sau giao dịch.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== GALLERY SECTION ===== -->
+<section class="gallery-grid" id="galary">
+  <div class="gallery-wrapper">
+
+    <div class="gallery-item item-1">
+      <img src="./images/img-balencia.jpg" alt="Ảnh 1">
+      <p>Bốt da cổ cao</p>
+
+    </div>
+
+    <div class="gallery-item item-2">
+      <img src="./images/img-burbery.webp" alt="Ảnh 2">
+      <p>Túi xách cho nữ</p>
+
+    </div>
+
+    <div class="gallery-item item-3">
+      <img src="./images/img-prada.avif" alt="Ảnh 7">
+      <p>Áo khoác cho nam</p>
+    </div>
+
+    <div class="gallery-item item-4">
+      <img src="./images/img-hermes.webp" alt="Ảnh 4">
+      <p>Đồng hồ</p>
+
+    </div>
+
+    <div class="gallery-item item-6">
+      <img src="./images/img-phukiennu.webp" alt="Ảnh 6">
+      <p>Phụ kiện cho nữ</p>
+
+    </div>
+
+    <div class="gallery-item item-7">
+      <img src="./images/img-lv2.webp" alt="Ảnh 3">
+      <p>Túi xách nam</p>
+
+    </div>
+
+    <div class="gallery-item item-8">
+      <img src="./images/img-lamdep.webp" alt="Ảnh 3">
+      <p>Làm đẹp</p>
+
+    </div>
+
+    <div class="gallery-item item-9">
+      <img src="./images/img-nuochoa.webp" alt="Ảnh 3">
+      <p>Nước hoa</p>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== LIGHTBOX ===== -->
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close" id="lightboxClose">&times;</span>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+
+<footer class="site-footer">
+  <div class="footer-inner">
+
+    <!-- LEFT -->
+    <div class="footer-col footer-left">
+      <div class="footer-logo">WIN<span>ESTO</span></div>
+
+      <div class="footer-contact">
+        <p><img alt="map" src="images/ic-map.png" />Địa chỉ: <a>Tổ 1 thôn 2 thăng điền quảng nam</a></p>
+        <p><img alt="phone" src="images/ic-phone.png" />Hotline: <a>0909 123 456</a></p>
+        <p><img alt="time" src="images/ic-clock.png" />Thời gian: <a>24/7</a></p>
+      </div>
+    </div>
+
+    <!-- CENTER -->
+    <div class="footer-col footer-center">
+      <h4>Liên kết</h4>
+      <ul class="footer-links">
+        <li><a href="#about">Về chúng tôi</a></li>
+        <li><a href="#procedure">Quy trình</a></li>
+        <li><a href="#commit">Cam kết</a></li>
+        <li><a href="#galary">Hình ảnh</a></li>
+      </ul>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="footer-col footer-right">
+      <!-- Bạn tự điền sau -->
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    Copyright © 2025 Muadohieu.com. All rights reserved
+  </div>
+</footer>
+
+<div class="social-bar">
+  <a href="tel:0909123456" class="social-item phone">
+    <span class="icon">
+      <img alt="phone" src="images/ic-phone.png" />
+    </span>
+    <span class="text">0909 123 456</span>
+  </a>
+
+  <a href="https://zalo.me/0909123456" target="_blank" class="social-item zalo">
+    <span class="icon">
+      <img alt="zalo" src="images/ic-zalo.png" />
+
+    </span>
+    <span class="text">Chat Zalo</span>
+  </a>
+</div>
+
+<div class="mobile-menu" id="mobileMenu">
+
+  <div class="menu-close" id="menuClose">
+    <span></span>
+    <span></span>
+  </div>
+
+  <ul>
+    <li><a href="#about">VỀ CHÚNG TÔI</a></li>
+        <li><a href="#procedure">QUY TRÌNH</a></li>
+        <li><a href="#commit">CAM KẾT</a></li>
+        <li><a href="#galary">HÌNH ẢNH</a></li>
+  </ul>
+
+  <div class="lightbox" id="lightbox">
+  <span class="lightbox-close">&times;</span>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
